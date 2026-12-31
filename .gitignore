@@ -1,0 +1,17 @@
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+*.apk
+*.aab
+*.keystore
+*.jks
+ios/**/DerivedData/
+ios/**/*.xcuserstate
+ios/Config/Local.xcconfig
+*.ipa
+.DS_Store
+*.log
+.idea/
+.vscode/
+*.iml
