@@ -2985,6 +2985,7 @@ class MainActivity : Activity() {
         const val REQ_POST_NOTIF = 104
         const val STATE_SHOWING_SETTINGS = "showing_settings"
         const val STATE_SHOWING_ABOUT = "showing_about"
+        const val INSTAGRAM_URL = "https://www.instagram.com/omartamimi.ai/"
         const val WEBSITE_URL = "https://YoSanket.vercel.app"
         const val GITHUB_README = "https://github.com/Sanket3yoprogrammer/mimi/blob/main/README.md"
     }
